@@ -1,5 +1,3 @@
-# Paths are relative to the notebooks/ folder, which is where the notebooks run from.
-
 # Consumption project path.
 consumption_dataset_ready_path: "../data/import/consumption_dataset_ready.xlsx"
 
@@ -16,8 +14,9 @@ daily_deliveries_db_xlsx_path: "../data/export/daily_deliveries_db.xlsx"
 consumption_db_csv_path: "../data/export/consumption_db.csv"
 daily_deliveries_db_csv_path: "../data/export/daily_deliveries_db.csv"
 
-# Adding zone column paths.
+# Adding zone column path.
 consumption_db_pbi_path: "../data/import/consumption_db_pbi.csv"
 daily_deliveries_db_pbi_path: "../data/import/daily_deliveries_db_pbi.csv"
+
 consumption_db_pbi_csv_path: "../data/export/consumption_db_pbi.csv"
 daily_deliveries_db_pbi_csv_path: "../data/export/daily_deliveries_db_pbi.csv"
