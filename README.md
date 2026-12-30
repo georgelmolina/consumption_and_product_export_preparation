@@ -2,6 +2,8 @@
 
 The bridge between the two concrete projects. It takes the cleaned consumption dataset and the delivery product catalogue, reconciles the product names across both, and exports the two tables that feed the Power BI models.
 
+Where the P_A3 and P_B2 plant codes come from. The consumption dataset records every load produced at the plants it covers, so a product that never appears there was not produced at any of them. The delivery did happen, so it came from a plant outside that coverage. Those rows, 29 products across 798 rows, are recoded P_A → P_A3 and P_B1 → P_B2. The 35 P_C1 rows, all anhydrite, meet the same criterion but keep their original code, since P_C1 already lies outside consumption coverage. Every delivery that does reconcile between the two datasets is left unchanged. This holds as long as the consumption export is complete for the plants it covers: a load missing from it would be recoded by mistake.
+
 It is also where one specific question gets answered: **which deliveries came from a plant the consumption records do not cover.**
 
 ---
